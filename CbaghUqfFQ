@@ -1,0 +1,13 @@
+import random
+
+def generate_random_list(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+random_length = random.randint(10, 20)
+random_list = generate_random_list(random_length)
+
+for num in random_list:
+    if num % 2 == 0:
+        print(f"{num} is even")
+    else:
+        print(f"{num} is odd")
